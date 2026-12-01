@@ -38,7 +38,7 @@
      [:.content
       [:h1 "Things I worked on"]
       [:.projects
-       (for [{:keys [link img name desc roles team period customer status stack stars installs visitors used-by quote]} projects]
+       (for [{:keys [link img name desc roles team period customer status stack stars installs visitors used-by edition quote]} projects]
          (list
            [:.project
             [:.project-img
@@ -71,7 +71,12 @@
               (when stack
                 (list [:dt "Stack"] [:dd [:raw-html stack]]))
               (when used-by
-                (list [:dt "Used by"] [:dd [:raw-html (str/join ", " used-by)]]))]]]
+                (list [:dt "Used by"] [:dd [:raw-html (str/join ", " used-by)]]))
+              (when edition
+                (list [:dt "Editions"]
+                  [:dd (interpose ", "
+                         (for [{:keys [name link]} edition]
+                           [:a {:href link} name]))]))]]]
            
            (for [quote quote
                  :let [{:keys [text source]} quote]]

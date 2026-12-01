@@ -262,6 +262,7 @@ I call this theme Alabaster and I’ve built it a couple of times for the editor
 - [VS Code](https://github.com/tonsky/vscode-theme-alabaster)
 - [JetBrains IDEs](https://github.com/tonsky/intellij-alabaster)
 - [Sublime Text](https://github.com/tonsky/sublime-scheme-alabaster) ([twice](https://github.com/tonsky/clojure-sublimed/?tab=readme-ov-file#color-scheme))
+- [Zed](https://github.com/tonsky/zed-theme-alabaster)
 
 It’s also been ported to many other editors and terminals; the most complete list is [probably here](https://github.com/tonsky/sublime-scheme-alabaster?tab=readme-ov-file#variations-1). If your editor is not on the list, try searching for it by name—it might be built-in already! I always wondered where these color themes come from, and now I became an author of one (and I still don’t know).
 

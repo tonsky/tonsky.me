@@ -1,4 +1,14 @@
 [[project]]
+name     = "Unquarantine"
+desc     = "macOS menubar app that automatically removes quarantine flag from all your downloads"
+link     = "https://github.com/tonsky/unquarantine"
+img      = "unquarantine.webp"
+roles    = ["Creator"]
+period   = "Sep 2026"
+status   = "Launched"
+stack    = "Swift"
+
+[[project]]
 name     = "clj-simple-stats"
 desc     = "Simple statistics for Clojure/Ring webapps"
 link     = "https://github.com/tonsky/clj-simple-stats"
@@ -25,7 +35,7 @@ roles    = ["Creator"]
 period   = "Jan 2025 — now"
 status   = "Launched"
 stack    = "Clojure"
-stars    = 201
+stars    = 236
 
 [[project]]
 name     = "Fast EDN"
@@ -36,7 +46,7 @@ roles    = ["Creator"]
 period   = "Dec 2024"
 status   = "Launched"
 stack    = "Clojure"
-stars    = 176
+stars    = 186
 
 [[project]]
 name     = "AlleKinos.de"
@@ -57,7 +67,7 @@ roles    = ["Creator"]
 period   = "Jan 2024 — Feb 2024"
 status   = "Launched"
 stack    = "Clojure"
-stars    = 277
+stars    = 309
 
 [[project]]
 name     = "Humble UI"
@@ -68,7 +78,7 @@ roles    = ["Creator"]
 period   = "Oct 2021 — now"
 status   = "Ongoing"
 stack    = "Clojure"
-stars    = 1163
+stars    = 1703
 
 [[project]]
 name     = "Clojure Sublimed"
@@ -105,7 +115,7 @@ roles    = ["Creator"]
 period   = "May 2021 — now"
 status   = "Ongoing"
 stack    = "Java, C++, ObjectiveC"
-stars    = 544
+stars    = 642
 
 [[project]]
 name     = "Skija"
@@ -118,7 +128,7 @@ status   = "Ongoing"
 customer = "<a href='https://www.jetbrains.com/company/'>JetBrains GmbH</a>"
 stack    = "Java, C++, OpenGL, Metal, DirectX"
 used-by  = ["Humble UI", "JetBrains Fleet", "Jetpack Compose Desktop"]
-stars    = 461
+stars    = 705
 [[project.quote]]
 text     = "I'm continually impressed by the stuff that comes out of the Clojure community. They really seem to punch above their weight in terms of useful output, novel ideas, interesting projects/products."
 source   = "<a href='https://news.ycombinator.com/item?id=25129608'>uDontKnowMe</a> on Hacker News"
@@ -163,6 +173,35 @@ text     = "If you are into product and design, you should check out grumpy.webs
 source   = "<a href='https://twitter.com/NotionHQ/status/979088664339689472'>Notion</a>, the all-in-one workspace"
 
 [[project]]
+name     = "Alabaster"
+desc     = "Minimalist color theme that highlights only what matters. <a href='https://tonsky.me/blog/syntax-highlighting/'>Read the rationale</a>."
+link     = "https://github.com/tonsky/sublime-scheme-alabaster"
+img      = "alabaster.webp"
+roles    = ["Creator"]
+period   = "April 2016 — now"
+status   = "Stable. Ported by the community to many other editors and terminals"
+stars    = 1637
+installs = 62811
+[[project.edition]]
+name     = "Light Table"
+link     = "https://github.com/tonsky/alabaster-lighttable-skin"
+[[project.edition]]
+name     = "VS Code"
+link     = "https://marketplace.visualstudio.com/items?itemName=tonsky.theme-alabaster"
+[[project.edition]]
+name     = "Sublime Text"
+link     = "https://github.com/tonsky/sublime-scheme-alabaster"
+[[project.edition]]
+name     = "JetBrains IDEs"
+link     = "https://github.com/tonsky/intellij-alabaster"
+[[project.edition]]
+name     = "Clojure Sublimed"
+link     = "https://github.com/tonsky/Clojure-Sublimed#color-scheme"
+[[project.edition]]
+name     = "Zed"
+link     = "https://github.com/tonsky/zed-theme-alabaster"
+
+[[project]]
 img      = "builder2.webp"
 name     = "Collaborative document editor"
 desc     = "In-browser, real-time, collaborative WYSIWYG editor for complex domain-specific documents."
@@ -194,7 +233,7 @@ source   = "<a href='https://twitter.com/RobStuttaford/status/984832783469219842
 link     = "https://github.com/tonsky/AnyBar"
 img      = "anybar.webp"
 name     = "AnyBar"
-stars    = 5980
+stars    = 6036
 desc     = "General-purpose macOS menubar status indicator."
 roles    = ["Creator"]
 period   = "March 2015 — August 2016"
@@ -204,7 +243,7 @@ status   = "Stable"
 link     = "https://github.com/tonsky/rum"
 name     = "Rum"
 img      = "rum.svg"
-stars    = 1777
+stars    = 1831
 desc     = "Simple, decomplected, isomorphic HTML UI library for ClojureScript (based on React) and Clojure (custom Server-Side Rendering implementation)."
 roles    = ["Creator"]
 used-by  = [
@@ -227,7 +266,7 @@ status = "Stable. Ongoing feature development and maintenance"
 link  = "https://github.com/tonsky/FiraCode"
 img   = "firacode.webp"
 name  = "Fira Code"
-stars = 80300
+stars = 82226
 desc  = "The most popular programming font with ligatures."
 roles = ["Creator"]
 used-by = [
@@ -246,7 +285,7 @@ status = "Stable. Widely used, ongoing improvements"
 link  = "https://github.com/tonsky/datascript"
 img   = "datascript.svg"
 name  = "DataScript"
-stars = 5660
+stars = 5798
 desc  = "Highly-flexible persistent in-memory storage and Datalog query engine for Clojure/Script and JS."
 roles = ["Creator"]
 used-by = [
