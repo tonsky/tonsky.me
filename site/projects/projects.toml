@@ -55,7 +55,8 @@ link     = "https://allekinos.de/"
 img      = "allekinos.webp"
 roles    = ["Creator"]
 period   = "May 2024"
-status   = "Launched, 1500 visitors/day"
+status   = "Launched"
+visitors = 35000
 stack    = "Clojure, DataScript, application.garden"
 
 [[project]]
