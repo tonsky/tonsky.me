@@ -233,7 +233,7 @@ Gigabyte M32U (4k @ 144Hz)</span></div>
 
 <div class="row"><img src="works.png" height=64> <span>Gigabyte M32UC with <a href="https://www.amazon.com/dp/B08B3XNZGS?ref=ppx_yo2ov_dt_b_product_details&th=1">JCE-DP/USB C-2m cable</a> at 144Hz and variable 48-144Hz</span></div>
 
-## <img src="mbp_14_2021.png" height=32> <span>MacBook Pro (M3 Pro, 14-inch, 2024)</span>
+## <img src="mbp_14_2021.png" height=32> <span>MacBook Pro (M3 Pro, 14-inch)</span>
 
 <div class="row"><img src="works.png" height=64> <span><a href="https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-usb-c-hub-monitor-u2723qe/apd/210-bdpf/monitors-monitor-accessories">Dell U2723QE</a> (4k @ 120hz)</span></div>
 
